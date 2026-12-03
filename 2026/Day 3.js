@@ -34,7 +34,7 @@ for (let x1 = 0; x1 < width; x1++) {
         if (input[y2]?.[x2] !== '#') continue;
 
         if (dy === 0) part1++;
-        part2++
+        part2++;
       }
     }
   }
